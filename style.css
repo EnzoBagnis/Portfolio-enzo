@@ -102,3 +102,4 @@ footer { border-top: 1px solid var(--line); padding: 18px 0; font-size: .85rem; 
   .facts { border-left: 0; border-top: 1px solid var(--line); padding: 20px 0 0; }
   .contact-box { padding: 30px 24px; }
 }
+.feature .actions { margin-top: 22px; }

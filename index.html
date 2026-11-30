@@ -33,6 +33,7 @@
     <div class="actions">
       <a class="btn primary" href="CV_Enzo_Bagnis.pdf" download>Télécharger mon CV</a>
       <a class="btn ghost" href="#contact">Me contacter</a>
+      <a class="btn ghost" href="https://github.com/EnzoBagnis" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
 </section>
@@ -66,7 +67,34 @@
 <section class="block" id="projets">
   <div class="wrap">
     <div class="head"><span class="num">02</span><h2>Projets</h2></div>
-    <div class="grid">
+
+    <article class="feature">
+      <div>
+        <div class="label">Projet personnel - open source</div>
+        <h3>Game Support Tracker</h3>
+        <div class="where">Pour la communauté Archipelago</div>
+        <p>Archipelago est un randomizer multi-jeux dont la communauté tient à jour une liste des jeux compatibles. Avec un ami, on a créé un outil qui surveille cette liste et montre uniquement ce qui a changé depuis la dernière visite : jeux ajoutés ou retirés, changements de statut, nouvelles versions publiées sur GitHub.</p>
+        <ul>
+          <li><b>Version 1 :</b> application de bureau en Python et Tkinter, avec un installateur Windows et plusieurs versions publiées.</li>
+          <li><b>Version 2 :</b> refonte en application web installable (PWA), sans serveur ni base de données. Une GitHub Action récupère les données toutes les 2 heures, calcule les changements et déploie le site sur GitHub Pages.</li>
+          <li>Données de l'utilisateur gardées dans le navigateur (IndexedDB), fonctionnement hors-ligne, interface en anglais, français et suédois.</li>
+          <li>Détection des jeux possédés via Steam (proxy Cloudflare Worker) ou un export Playnite.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn primary" href="https://enzobagnis.github.io/GameSupportTracker/" target="_blank" rel="noopener">Voir le site</a>
+          <a class="btn ghost" href="https://github.com/EnzoBagnis/GameSupportTracker" target="_blank" rel="noopener">Code sur GitHub</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <dt>Équipe</dt><dd>Duo</dd>
+        <dt>Depuis</dt><dd>Mars 2026</dd>
+        <dt>Version 1</dt><dd>Python, Tkinter, PyInstaller</dd>
+        <dt>Version 2</dt><dd>JavaScript, PWA, IndexedDB, GitHub Actions, GitHub Pages</dd>
+        <dt>Licence</dt><dd>MIT</dd>
+      </dl>
+    </article>
+
+    <div class="grid" style="margin-top:20px">
 
       <article class="card">
         <div class="meta"><span class="n">01</span><span>BUT - en équipe</span></div>
@@ -128,7 +156,7 @@
       </div>
       <div>
         <h3>Données et outils</h3>
-        <ul><li>MySQL, MariaDB, Oracle</li><li>Git et GitHub</li><li>Docker</li><li>Linux</li><li>IntelliJ IDEA, Vite</li></ul>
+        <ul><li>MySQL, MariaDB, Oracle</li><li>Git, GitHub, GitHub Actions</li><li>Docker</li><li>Linux</li><li>IntelliJ IDEA, Vite</li></ul>
       </div>
       <div>
         <h3>Langues</h3>
@@ -176,6 +204,7 @@
       <ul>
         <li><a href="mailto:enzobagnis13@gmail.com">enzobagnis13@gmail.com</a></li>
         <li>07 88 07 65 98</li>
+        <li><a href="https://github.com/EnzoBagnis" target="_blank" rel="noopener">github.com/EnzoBagnis</a></li>
         <li>Aix-en-Provence (13)</li>
       </ul>
     </div>
